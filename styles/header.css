@@ -1,0 +1,28 @@
+/* Estilos para o cabeçalho superior (.main-header) e o rodapé (.main-footer) */
+.main-header, .main-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px; /* Ajuste o padding conforme necessário */
+    width: 100%;
+    /* Adicione estilo de sombra ou linha se necessário */
+}
+
+.logo, .logo-footer {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.main-header {
+    height: 70px;
+}
+
+.main-footer {
+    border-top: 1px solid var(--secondary-color); /* Linha sutil no rodapé */
+    font-size: 0.9em;
+    color: var(--text-light);
+}
+
+.footer-links a {
+    margin-left: 20px;
+}

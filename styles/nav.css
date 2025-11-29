@@ -1,0 +1,24 @@
+/* Estilos para a navegação (.nav-menu) */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px; /* Espaço entre os itens do menu */
+    font-size: 0.95em;
+    font-weight: 500;
+}
+
+.nav-menu a:hover {
+    color: var(--accent-color); /* Efeito ao passar o mouse */
+}
+
+.user-profile-icon img {
+    width: 30px; /* Tamanho do ícone de perfil na navegação */
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.search-icon {
+    font-size: 1.2em; /* Estiliza o ícone de busca */
+    cursor: pointer;
+}

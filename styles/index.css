@@ -1,0 +1,85 @@
+/* Estilos específicos da página de perfil e galeria */
+.profile-page {
+    max-width: 1200px; /* Largura máxima do conteúdo */
+    margin: 0 auto;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1fr; /* Em telas pequenas, fica em uma coluna */
+}
+
+/* Informações do Perfil - Adaptar para alinhamento horizontal em telas maiores */
+.profile-info-aside {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.profile-avatar img {
+    width: 150px; /* Tamanho do avatar principal */
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-details h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.bio {
+    color: var(--text-light);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.profile-stats {
+    display: flex;
+    flex-direction: column; /* Estatísticas em linhas separadas */
+    font-size: 0.9em;
+    line-height: 1.8;
+}
+
+/* Galeria de Fotos */
+.gallery-grid {
+    display: grid;
+    /* 4 colunas com o mesmo tamanho (para desktop) */
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 15px; /* Espaço entre as fotos */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px; /* Altura fixa para as fotos (ajuste conforme o tamanho real) */
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+    border-radius: 8px; /* Borda levemente arredondada */
+    transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.02);
+    opacity: 0.9;
+}
+
+/* Media Queries (para tornar responsivo como no modelo) */
+@media (max-width: 1024px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 colunas em tablets */
+    }
+}
+
+@media (max-width: 768px) {
+    .profile-info-aside {
+        flex-direction: column; /* Perfil empilhado em telas menores */
+        align-items: center;
+        text-align: center;
+    }
+    .profile-details {
+        text-align: center;
+    }
+    .profile-stats {
+        align-items: center;
+    }
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 colunas em celulares */
+    }
+}

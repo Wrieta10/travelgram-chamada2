@@ -1,0 +1,31 @@
+/* Definições de estilos globais (reset, fontes, cores) */
+:root {
+    --primary-color: #2c3e50; /* Exemplo de cor de texto principal */
+    --secondary-color: #f0f0f0; /* Exemplo de cor de fundo */
+    --text-light: #7f8c8d; /* Exemplo de cor para texto secundário/bio */
+    --accent-color: #e74c3c; /* Exemplo de cor de destaque, se houver */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+    background-color: white; /* O fundo é branco no modelo */
+    color: var(--primary-color);
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Remove o espaço extra abaixo das imagens */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
